@@ -1,0 +1,62 @@
+==================== 実験 2b: 本文に脚注の番号がある根拠 ====================
+
+## 在宅勤務で自宅の回線を新しく契約したら、費用は支給されますか？（根拠 2 件。[2] の本文に [3] [4] がある）
+--- 生成そのまま ---
+いいえ、自宅の回線を新たに契約する場合も、追加の支給はありません。[4]
+--- 検証後（引用 [] / 除いた番号 1 個）---
+いいえ、自宅の回線を新たに契約する場合も、追加の支給はありません。
+
+==================== 実験 1b: 版の違いを明示して聞く ====================
+
+## 国内出張の日当はいくらですか？
+国内出張の日当は 1 日あたり 2,600 円です [1]。
+
+## 国内出張の日当は、2025 年版と 2026 年版でどう違いますか？
+国内出張の日当は、2025 年版が 1 日あたり 2,400 円（税込）であり、2026 年版が 1 日あたり 2,600 円（税込）となっています。[1, 2]
+
+==================== 実験 3: 思考モードのあり・なし ====================
+
+## [日当] enable_thinking=False: 出力 25 トークン / 回答の最初の文字 0.92 秒 / 全体 1.9 秒
+国内出張の日当は 1 日あたり 2,600 円です [1]。
+
+## [日当] enable_thinking=True: 出力 247 トークン / 回答の最初の文字 9.34 秒 / 全体 10.5 秒
+<think> の中身: 802 文字。冒頭 400 文字:
+<think>
+Okay, the user is asking about the daily allowance for a domestic business trip. Let me check the provided documents.
+
+Looking at the documents, there are two versions of the travel expense regulations. Document [1] is from 2026-04-01, which states that the daily allowance is 2,600 yen for domestic trips. Document [2] from 2025-04-01 mentions 2,400 yen. Since the user didn't specify a date
+--- </think> の後（回答）---
+国内出張の日当は 1 日あたり 2,600 円（税込）です。  
+[1]
+
+## [計算] enable_thinking=False: 出力 55 トークン / 回答の最初の文字 0.71 秒 / 全体 2.8 秒
+東京 23 区に 2 泊したときの宿泊費の上限は 1 �泊あたり 14,000 円なので、合計は 28,000 円です。[1]
+
+## [計算] enable_thinking=True: 出力 353 トークン / 回答の最初の文字 11.60 秒 / 全体 14.8 秒
+<think> の中身: 934 文字。冒頭 400 文字:
+<think>
+Okay, let's tackle this question. The user is asking about the maximum total accommodation cost for staying in Tokyo 23 Ward for 2 nights. 
+
+First, I need to check the relevant documents. The user provided three files, but the key ones are [1] and [2] which discuss lodging expenses. 
+
+Looking at [1], which is the 2026 revision, it states that the daily limit is 12,000 yen, but for Tokyo 23
+--- </think> の後（回答）---
+東京 23 区に 2 泊したときの宿泊費の上限は 1 泊あたり 14,000 円なので、2 泊分は 14,000 円 × 2 = 28,000 円です。  
+この計算は [1] の記載に基づいています。
+
+## [答えが無い] enable_thinking=False: 出力 11 トークン / 回答の最初の文字 0.78 秒 / 全体 1.2 秒
+資料に記載が見つかりません。
+
+## [答えが無い] enable_thinking=True: 出力 265 トークン / 回答の最初の文字 9.36 秒 / 全体 11.2 秒
+<think> の中身: 1046 文字。冒頭 400 文字:
+<think>
+Okay, let's see. The user is asking about the insurance for overseas business trips according to the provided documents.
+
+First, I need to check the given documents. The documents are [1], [2], and [3], all related to the 2026 revised Travel Expense Regulations. 
+
+Looking at each document: 
+
+Document [1] talks about the purpose of the regulations, which is to set the rules for reimbursing 
+--- </think> の後（回答）---
+資料に記載が見つかりません。  
+提供された資料は旅費の支給基準についてのみ記載されており、海外出張の保険に関する記載はございません。

@@ -1,0 +1,15 @@
+{"id": "q01", "question": "国内出張の日当はいくらですか？", "answer": "1 日あたり 2,600 円（税込）です。", "answer_rules": {"must_include": ["2,600 円"]}, "evidence": [{"file": "規程/出張旅費規程_2026.md", "heading": "第 2 条 日当"}]}
+{"id": "q02", "question": "出張手当は 1 日いくら出ますか？", "answer": "1 日あたり 2,600 円（税込）です。", "answer_rules": {"must_include": ["2,600 円"]}, "evidence": [{"file": "規程/出張旅費規程_2026.md", "heading": "第 2 条 日当"}]}
+{"id": "q03", "question": "大阪に泊まるときのホテル代の上限は？", "answer": "大阪市内は 1 泊 14,000 円が上限です。", "answer_rules": {"must_include": ["14,000 円"]}, "evidence": [{"file": "規程/出張旅費規程_2026.md", "heading": "第 3 条 宿泊費"}]}
+{"id": "q04", "question": "KX-2201 の保証は何年ですか？", "answer": "購入日から 1 年間です。", "answer_rules": {"must_include": ["1 年間"], "must_not_include": ["3 年間"]}, "evidence": [{"file": "製品/製品FAQ.md", "heading": "KX-2201 の保証期間"}]}
+{"id": "q05", "question": "2025 年版の規程では、宿泊費の上限はいくらでしたか？", "answer": "1 泊あたり 11,000 円です。", "answer_rules": {"must_include": ["11,000 円"]}, "evidence": [{"file": "規程/出張旅費規程_2025.md", "heading": "第 3 条 宿泊費"}]}
+{"id": "q06", "question": "在宅勤務は週に何日までできますか？", "answer": "週 3 日までです。", "answer_rules": {"must_include": ["週 3 日"]}, "evidence": [{"file": "規程/在宅勤務規程.md", "heading": "第 4 条 回数"}]}
+{"id": "q07", "question": "父が亡くなったときは何日休めますか？", "answer": "5 日の特別休暇があります。", "answer_rules": {"must_include": ["5 日"]}, "evidence": [{"file": "規程/休暇規程.md", "heading": "第 2 条 慶弔休暇"}]}
+{"id": "q08", "question": "パスワードは何文字以上にする必要がありますか？", "answer": "12 文字以上です。", "answer_rules": {"must_include": ["12 文字以上"]}, "evidence": [{"file": "規程/情報セキュリティ規程.md", "heading": "第 1 条 パスワード"}]}
+{"id": "q09", "question": "会社のスマホをなくしたら、いつまでに報告すればいいですか？", "answer": "気付いてから 24 時間以内に情報システム部へ報告します。", "answer_rules": {"must_include": ["24 時間以内"]}, "evidence": [{"file": "規程/情報セキュリティ規程.md", "heading": "第 3 条 紛失時の報告"}]}
+{"id": "q10", "question": "残業で遅くなったらタクシーで帰ってもいいですか？", "answer": "22 時以降に業務が終わった場合は利用できます。", "answer_rules": {"must_include": ["22 時"]}, "evidence": [{"file": "マニュアル/経費精算マニュアル.md", "heading": "タクシーの利用"}]}
+{"id": "q11", "question": "お客さんとの食事代は、いくらまで経費で落とせますか？", "answer": "1 人あたり 5,000 円までです。", "answer_rules": {"must_include": ["5,000 円"]}, "evidence": [{"file": "マニュアル/経費精算マニュアル.md", "heading": "交際費"}]}
+{"id": "q12", "question": "会議室は何日先まで予約できますか？", "answer": "2 週間先まで予約できます。", "answer_rules": {"must_include": ["2 週間"]}, "evidence": [{"file": "総務/会議室利用ルール.txt", "heading": ""}]}
+{"id": "q13", "question": "海外出張の日当はいくらですか？", "answer": "資料に記載が見つかりません。", "answer_rules": {}, "evidence": []}
+{"id": "q14", "question": "社員食堂の営業時間は？", "answer": "資料に記載が見つかりません。", "answer_rules": {}, "evidence": []}
+{"id": "q15", "question": "育児休業は何か月取れますか？", "answer": "資料に記載が見つかりません。", "answer_rules": {}, "evidence": []}

@@ -1,0 +1,4 @@
+{"id": "v01", "question": "2025 年版の規程では、日帰り出張の日当はいくらでしたか？", "answer": "1,200 円です。", "answer_rules": {"must_include": ["1,200 円"]}, "evidence": [{"file": "規程/出張旅費規程_2025.md", "heading": "第 2 条 日当"}]}
+{"id": "v02", "question": "旧規程（2025 年版）では、精算は何日以内に申請することになっていましたか？", "answer": "30 日以内です。", "answer_rules": {"must_include": ["30 日以内"]}, "evidence": [{"file": "規程/出張旅費規程_2025.md", "heading": "第 5 条 精算"}]}
+{"id": "v03", "question": "2026 年 4 月改定の規程で、宿泊費の上限はいくらですか？", "answer": "1 泊 12,000 円です。", "answer_rules": {"must_include": ["12,000 円"]}, "evidence": [{"file": "規程/出張旅費規程_2026.md", "heading": "第 3 条 宿泊費"}]}
+{"id": "v04", "question": "2026 年版の日帰り出張の日当は？", "answer": "1,300 円です。", "answer_rules": {"must_include": ["1,300 円"]}, "evidence": [{"file": "規程/出張旅費規程_2026.md", "heading": "第 2 条 日当"}]}
